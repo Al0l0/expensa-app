@@ -30,24 +30,38 @@ legalización en **PDF, Excel o Word** con el logo y el formato de tu empresa.
 - 🔁 **Lleva tu empresa a otro equipo** con un archivo .expensa: el formato,
   las firmas, el logo y la plantilla en un solo archivo, para tu celular o
   para compartir con compañeros.
+- ⚡ **Gastos frecuentes:** peajes, gasolina o el hotel de siempre se llenan
+  con un toque (proveedor, NIT, categoría, valor...). Solo cambias el N° de
+  factura. Con autocompletar y "Repetir gasto".
+- 🔄 **Sincroniza el computador y el celular** por Wi-Fi con un código QR,
+  sin internet ni cuentas: los datos van directo de un equipo al otro.
+- 💾 **Respaldo en un archivo** con todos tus datos y fotos.
 - 🧭 **Ayuda incluida:** recorrido inicial por la app y manual paso a paso.
 - 📴 **Funciona sin internet** y tus datos nunca salen de tu dispositivo.
 
 ## Descargas
 
-Versión actual: **0.3.0** (de prueba). Todas las versiones están en
+Versión actual: **0.4.0** (de prueba). Todas las versiones están en
 [Releases](../../releases).
 
 | Plataforma | Descarga |
 |---|---|
-| Windows (instalador) | [Expensa-0.3.0-Windows-Setup.exe](../../releases/download/v0.3.0/Expensa-0.3.0-Windows-Setup.exe) |
-| Windows (portátil, sin instalar) | [Expensa-0.3.0-Windows-portable.zip](../../releases/download/v0.3.0/Expensa-0.3.0-Windows-portable.zip) |
-| Android 7 o superior | [Expensa-0.3.0-Android.apk](../../releases/download/v0.3.0/Expensa-0.3.0-Android.apk) |
+| Windows (instalador) | [Expensa-0.4.0-Windows-Setup.exe](../../releases/download/v0.4.0/Expensa-0.4.0-Windows-Setup.exe) |
+| Windows (portátil, sin instalar) | [Expensa-0.4.0-Windows-portable.zip](../../releases/download/v0.4.0/Expensa-0.4.0-Windows-portable.zip) |
+| Android 7 o superior | [Expensa-0.4.0-Android.apk](../../releases/download/v0.4.0/Expensa-0.4.0-Android.apk) |
 | iPhone / iPad | En preparación |
 
 En Windows, SmartScreen puede advertir que la app no es conocida: pulsa
 *Más información* → *Ejecutar de todas formas*. En Android, permite instalar
 apps de esta fuente cuando te lo pida.
+
+### Novedades de la 0.4.0
+
+- Gastos frecuentes, autocompletar proveedor y "Repetir gasto".
+- Fecha sugerida (hoy, o la del último gasto si el viaje ya pasó); siempre
+  editable para legalizaciones atrasadas.
+- Sincronización entre computador y celular por Wi-Fi con código QR.
+- Respaldo y restauración en un archivo (.expensa-respaldo).
 
 ### Novedades de la 0.3.0
 
