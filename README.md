@@ -20,23 +20,43 @@ legalización en **PDF, Excel o Word** con el logo y el formato de tu empresa.
   anticipo: cuánto devuelves o cuánto te deben reembolsar.
 - 📄 **Exporta a PDF, Excel y Word**, con firmas y las fotos de los
   comprobantes, o en un .zip con las fotos originales para enviar por correo.
+- 📊 **Llena el Excel de tu empresa.** Si tu empresa ya tiene su formato de
+  legalización en Excel, cárgalo una vez y Expensa lo llena con tus gastos:
+  detecta la tabla y los datos, agrega filas si hace falta y respeta las
+  fórmulas. El formato de Expensa sigue disponible.
+- ✍️ **Formato profesional:** título y control documental (código, versión y
+  fecha), N° de ítem, valor total en letras, tu firma escaneada y todas las
+  firmas que pida tu empresa (revisión, verificación, aprobación).
+- 🔁 **Lleva tu empresa a otro equipo** con un archivo .expensa: el formato,
+  las firmas, el logo y la plantilla en un solo archivo, para tu celular o
+  para compartir con compañeros.
+- 🧭 **Ayuda incluida:** recorrido inicial por la app y manual paso a paso.
 - 📴 **Funciona sin internet** y tus datos nunca salen de tu dispositivo.
 
 ## Descargas
 
-Versión actual: **0.2.0** (de prueba). Todas las versiones están en
+Versión actual: **0.3.0** (de prueba). Todas las versiones están en
 [Releases](../../releases).
 
 | Plataforma | Descarga |
 |---|---|
-| Windows (instalador) | [Expensa-0.2.0-Windows-Setup.exe](../../releases/download/v0.2.0/Expensa-0.2.0-Windows-Setup.exe) |
-| Windows (portátil, sin instalar) | [Expensa-0.2.0-Windows-portable.zip](../../releases/download/v0.2.0/Expensa-0.2.0-Windows-portable.zip) |
-| Android 7 o superior | [Expensa-0.2.0-Android.apk](../../releases/download/v0.2.0/Expensa-0.2.0-Android.apk) |
+| Windows (instalador) | [Expensa-0.3.0-Windows-Setup.exe](../../releases/download/v0.3.0/Expensa-0.3.0-Windows-Setup.exe) |
+| Windows (portátil, sin instalar) | [Expensa-0.3.0-Windows-portable.zip](../../releases/download/v0.3.0/Expensa-0.3.0-Windows-portable.zip) |
+| Android 7 o superior | [Expensa-0.3.0-Android.apk](../../releases/download/v0.3.0/Expensa-0.3.0-Android.apk) |
 | iPhone / iPad | En preparación |
 
 En Windows, SmartScreen puede advertir que la app no es conocida: pulsa
 *Más información* → *Ejecutar de todas formas*. En Android, permite instalar
 apps de esta fuente cuando te lo pida.
+
+### Novedades de la 0.3.0
+
+- Llenado de la plantilla Excel original de la empresa.
+- Encabezado con control documental, N° de ítem, valor en letras y número de
+  legalización.
+- Firmas configurables e imagen de tu firma. Logos en SVG.
+- Exportar e importar empresas (.expensa).
+- Sección de ayuda con manual y recorrido inicial.
 
 ## Apoya el proyecto ❤️
 
@@ -50,6 +70,8 @@ desarrollador con un donativo voluntario:
 Abre un [issue](../../issues) contando qué pasó o qué te gustaría tener.
 
 ---
+
+Powered by [alejandroceve.com](https://alejandroceve.com)
 
 © 2026 Expensa. El código fuente no es público; esta página contiene la
 información y las descargas de la aplicación.
