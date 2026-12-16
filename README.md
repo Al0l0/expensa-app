@@ -13,20 +13,30 @@ legalización en **PDF, Excel o Word** con el logo y el formato de tu empresa.
   NIT/RUT, moneda y colores. Si cambias de trabajo, solo agregas otra.
 - 🧩 **Tú eliges el formato.** Activa, renombra y ordena las columnas del
   reporte, y crea columnas propias (centro de costo, proyecto...).
-- 🧾 **Gastos con foto del comprobante**, categoría, proveedor, NIT, factura,
-  método de pago y orden de trabajo (OT).
+- 🧾 **Gastos con fotos del comprobante** (varias por gasto: facturas de
+  varias hojas, vouchers), tipo de soporte (factura electrónica, física o sin
+  soporte), categoría, proveedor, NIT, método de pago y orden de trabajo (OT).
 - 💵 **Liquidación automática:** totales por categoría y cruce con el
   anticipo: cuánto devuelves o cuánto te deben reembolsar.
-- 📄 **Exporta a PDF, Excel y Word**, con firmas y anexo de comprobantes.
+- 📄 **Exporta a PDF, Excel y Word**, con firmas y las fotos de los
+  comprobantes, o en un .zip con las fotos originales para enviar por correo.
 - 📴 **Funciona sin internet** y tus datos nunca salen de tu dispositivo.
 
 ## Descargas
 
-| Plataforma | Estado |
+Versión actual: **0.2.0** (de prueba). Todas las versiones están en
+[Releases](../../releases).
+
+| Plataforma | Descarga |
 |---|---|
-| Android | Próximamente en [Releases](../../releases) |
-| Windows | Próximamente en [Releases](../../releases) |
+| Windows (instalador) | [Expensa-0.2.0-Windows-Setup.exe](../../releases/download/v0.2.0/Expensa-0.2.0-Windows-Setup.exe) |
+| Windows (portátil, sin instalar) | [Expensa-0.2.0-Windows-portable.zip](../../releases/download/v0.2.0/Expensa-0.2.0-Windows-portable.zip) |
+| Android 7 o superior | [Expensa-0.2.0-Android.apk](../../releases/download/v0.2.0/Expensa-0.2.0-Android.apk) |
 | iPhone / iPad | En preparación |
+
+En Windows, SmartScreen puede advertir que la app no es conocida: pulsa
+*Más información* → *Ejecutar de todas formas*. En Android, permite instalar
+apps de esta fuente cuando te lo pida.
 
 ## Apoya el proyecto ❤️
 
