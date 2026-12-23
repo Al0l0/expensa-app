@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" alt="Expensa" width="600"></p>
+
 # Expensa
 
 **Legaliza los gastos de tus viajes de trabajo en minutos.**
@@ -41,19 +43,24 @@ legalización en **PDF, Excel o Word** con el logo y el formato de tu empresa.
 
 ## Descargas
 
-Versión actual: **0.4.0** (de prueba). Todas las versiones están en
+Versión actual: **0.5.0** (de prueba). Todas las versiones están en
 [Releases](../../releases).
 
 | Plataforma | Descarga |
 |---|---|
-| Windows (instalador) | [Expensa-0.4.0-Windows-Setup.exe](../../releases/download/v0.4.0/Expensa-0.4.0-Windows-Setup.exe) |
-| Windows (portátil, sin instalar) | [Expensa-0.4.0-Windows-portable.zip](../../releases/download/v0.4.0/Expensa-0.4.0-Windows-portable.zip) |
-| Android 7 o superior | [Expensa-0.4.0-Android.apk](../../releases/download/v0.4.0/Expensa-0.4.0-Android.apk) |
+| Windows (instalador) | [Expensa-0.5.0-Windows-Setup.exe](../../releases/download/v0.5.0/Expensa-0.5.0-Windows-Setup.exe) |
+| Windows (portátil, sin instalar) | [Expensa-0.5.0-Windows-portable.zip](../../releases/download/v0.5.0/Expensa-0.5.0-Windows-portable.zip) |
+| Android 7 o superior | [Expensa-0.5.0-Android.apk](../../releases/download/v0.5.0/Expensa-0.5.0-Android.apk) |
 | iPhone / iPad | En preparación |
 
 En Windows, SmartScreen puede advertir que la app no es conocida: pulsa
 *Más información* → *Ejecutar de todas formas*. En Android, permite instalar
 apps de esta fuente cuando te lo pida.
+
+### Novedades de la 0.5.0
+
+- Logo e íconos nuevos en Windows y Android.
+- Colores renovados, en tema claro y oscuro.
 
 ### Novedades de la 0.4.0
 
